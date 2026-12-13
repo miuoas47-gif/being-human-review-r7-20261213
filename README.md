@@ -6,6 +6,10 @@
 
 A tiny Python program that writes a funny one-line review of being human to `/output/entry.txt` (falling back to `./entry.txt`).
 
+## Why this review
+
+The joke treats being human like a product subscription you never signed up for: the planet itself is gorgeous and the basics — breathing, existing — come free, but the recurring charges are absurd. Rent renews monthly, teeth demand expensive maintenance, and your brain helpfully replays an embarrassing moment from age twelve at 3 a.m. with no unsubscribe button. That contrast between a beautiful product and a terrible billing plan is what earns it a grudging two out of five stars: not unusable, just impossible to cancel.
+
 ## Run it
 
 ```sh
